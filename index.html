@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Samiya 💗</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(#ffc2dd,#fff0f6);text-align:center;color:#7a1746;overflow-x:hidden}
+#start{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+h1{font-size:38px}button{background:#ff4d88;color:#fff;border:0;padding:16px 30px;border-radius:30px;font-size:18px;box-shadow:0 5px 15px #ff8fb5}
+#surprise{display:none;padding:30px 20px;line-height:1.8;font-size:18px}
+.card{background:#ffffffcc;border-radius:25px;padding:25px;max-width:500px;margin:auto;box-shadow:0 5px 20px #ffb3cc}
+.heart{position:fixed;bottom:-20px;font-size:24px;animation:up 4s linear forwards}
+@keyframes up{to{transform:translateY(-110vh);opacity:0}}
+iframe{max-width:90%;border-radius:15px;margin-top:10px}
+</style></head><body>
+<div id="start"><div style="font-size:60px">🎁💗</div><h1>Samiya</h1>
+<p>Tuzhyasathi ek cute surprise ahe ✨</p>
+<button onclick="openSurprise()">Tap to Open Surprise 💗</button></div>
+<div id="surprise"><div class="card">
+<h1>Happy New Year<br>Samiya 🎉💗</h1>
+<p><b>Ek tu hi yaar mera,<br>mujhko kya duniya se lena ❤️</b></p>
+<p>Tu fakt mazi best friend nahis, tu mazi sister, maza secret keeper aani mala hasavnari mazi favourite vyakti ahes.</p>
+<p>Tu sobat aslis ki sadha divas pan special hoto. Aapla hasna, aaplya goshti aani aapla vedepana mala khup priya ahe 🥹💗</p>
+<p>Pan tu khup drama karte 😂 aani khayla basli ki mala visarte. Tari pan tuzi jaga koni gheu shakat nahi.</p>
+<p>Navin varshat aapli friendship asich rahu de. Tu hasat raha, khup success milav aani mala kadhich visru nako, nahi tar mi tuzhya ghari yeun basen 😂❤️</p>
+<p><b>Love you bestie, mazi jaan!</b><br>- Tumchi Aarya 💗</p>
+<p>🎵 Tuzhyasathi he song 🎵</p>
+<iframe width="320" height="180" src="https://www.youtube.com/embed/BTRPBiE_1lA?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div></div>
+<script>
+function openSurprise(){document.getElementById('start').style.display='none';document.getElementById('surprise').style.display='block';
+setInterval(()=>{let h=document.createElement('div');h.className='heart';h.innerHTML='💗';h.style.left=Math.random()*100+'vw';document.body.appendChild(h);setTimeout(()=>h.remove(),4000)},400)}
+</script></body></html>
